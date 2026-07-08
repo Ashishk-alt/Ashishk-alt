@@ -1,16 +1,16 @@
-<h1 align="center">Hi 👋, I'm Ashish Kumar</h1>
+<h1 align="center"> Ashish Kumar</h1>
 
 <h3 align="center">
 Full Stack Developer | MERN Stack | Java | DSA Enthusiast
 </h3>
 
 <p align="center">
-I'm a passionate B.Tech Computer Science student at <b>IILM University</b>, graduating in 2027.
+I'm a B.Tech Computer Science student at <b>IILM University</b>, graduating in 2027.
 </p>
 
 ---
 
-# 🙋 About Me
+# About Me
 
 I'm a passionate Full Stack Developer with a strong interest in building scalable and user-friendly web applications.
 
@@ -20,15 +20,6 @@ I enjoy solving real-world problems through technology and have built projects r
 
 I'm actively looking for Software Development, Full Stack, and Frontend internship opportunities where I can contribute, learn, and grow as an engineer.
 
----
-
-# 🚀 Current Focus
-
-- 🌱 Learning Spring Boot & System Design
-- 💻 Solving Data Structures & Algorithms
-- ⚛️ Building Full Stack MERN Applications
-- 🤖 Exploring AI-powered Web Applications
-- 🚀 Preparing for Software Development Roles
 
 ---
 
@@ -38,7 +29,6 @@ I'm actively looking for Software Development, Full Stack, and Frontend internsh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://client-smoky-sigma-36.vercel.app/)
 
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto: kumar2347ashish@gmail.com)
 
 ---
 
@@ -124,31 +114,8 @@ A finance analytics dashboard built using Python, Pandas, PostgreSQL, Streamlit,
 
 A Deep Learning project for detecting adversarial attacks in image classification systems using CNNs and machine learning techniques.
 
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Ashishk-alt&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Ashishk-alt&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashishk-alt&layout=compact&theme=tokyonight)
-
----
 
 
-
----
-
-# 🎯 Goals for 2026
-
-- 🚀 Crack a Software Development Internship
-- 🌟 Reach 500+ DSA Problems
-- ⚡ Master Spring Boot
-- ☁️ Learn AWS & Deployment
-- 📈 Contribute to Open Source
-
----
 
 <p align="center">
 ⭐ Thanks for visiting my profile! ⭐
